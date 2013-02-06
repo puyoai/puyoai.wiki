@@ -15,3 +15,10 @@ Generate make files using `cmake` command, and `make`.
 $ cmake .
 $ make
 ```
+
+# How to run
+Run duel server with passing two CPUs as arguments.
+```
+$ ./duel/duel cpu/sample/run.sh cpu/sample/run.sh
+```
+
