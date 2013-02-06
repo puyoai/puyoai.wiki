@@ -58,3 +58,7 @@ make clean 相当は
 ## cpu/*/CMakeLists.txt
 
 ターゲット名がかぶると怒られるので、適当にラッパを作って各自の名前空間に押しこめるようにしています。 cpu_setup("hoge") などとして namespace を登録しておいて、 cpu_target_link_libraries 、 cpu_add_executable 、それと cpu_add_test を使ってもらう感じになっています。これらの 3 種に関して、 cpu_ prefix がつかないものを使うと global なターゲットの名前空間が汚れるので(例えば cpu ってバイナリを普通に作ると他の人とかぶる)、なにか作る場合は自分の名前をターゲット名に含むようにして下さい (hamaji_lib は OK)。
+
+## CXXFLAGS 相当を追加したい
+
+現状まっとうな手段では無理かもです。 TODO
