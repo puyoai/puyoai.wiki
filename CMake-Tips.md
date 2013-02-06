@@ -61,4 +61,4 @@ make clean 相当は
 
 ## CXXFLAGS 相当を追加したい
 
-現状まっとうな手段では無理かもです。 TODO
+    $ cmake . -G Ninja -DCMAKE_CXX_FLAGS=-std=c++0x
