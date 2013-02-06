@@ -11,6 +11,7 @@ Following tools are optional.
 
 # How to build
 Generate make files using `cmake` command, and `make`.
-  $ cmake .
-  $ make
-
+```
+$ cmake .
+$ make
+```
